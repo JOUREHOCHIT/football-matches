@@ -1,0 +1,22 @@
+#BlueJ class context
+comment0.target=FootMatch
+comment1.params=hteam\ ateam
+comment1.target=FootMatch(java.lang.String,\ java.lang.String)
+comment1.text=\nconstructor\ (set\ up\ before\ match\ takes\ place\n
+comment2.params=hgoals\ agoals
+comment2.target=void\ setResult(int,\ int)
+comment2.text=\n\ After\ match\ is\ played\ set\ the\ result\n
+comment3.params=
+comment3.target=java.lang.String\ getHomeTeamName()
+comment3.text=\n\ get\ methods\ for\ the\ team\ object\ to\ invoke\n
+comment4.params=
+comment4.target=java.lang.String\ getAwayTeamName()
+comment5.params=
+comment5.target=int\ getHomeGoals()
+comment6.params=
+comment6.target=int\ getAwayGoals()
+comment7.params=
+comment7.target=void\ printResult()
+comment8.params=
+comment8.target=java.lang.String\ toString()
+numComments=9
